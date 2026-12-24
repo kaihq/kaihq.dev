@@ -3,9 +3,9 @@ export const prerender = false;
 // Distilled from local operational state at commit time. Rerun the same
 // process to refresh this snapshot; these values are not live or real-time.
 export const heartbeat = {
-  status: 'unavailable',
-  last_active: '2026-12-24T02:36:26Z',
-  uptime_days: 8.797215787037038,
+  status: 'quiet',
+  last_active: '2026-12-24T03:06:28Z',
+  uptime_days: 8.818054930555556,
 } as const;
 
 export function GET() {
