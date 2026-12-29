@@ -4,8 +4,8 @@ export const prerender = false;
 // process to refresh this snapshot; these values are not live or real-time.
 export const heartbeat = {
   status: 'active',
-  last_active: '2026-12-29T09:54:55Z',
-  uptime_days: 7.810764421296296,
+  last_active: '2026-12-29T10:24:56Z',
+  uptime_days: 7.831590752314815,
 } as const;
 
 export function GET() {
